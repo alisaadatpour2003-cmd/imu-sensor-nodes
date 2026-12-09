@@ -42,3 +42,16 @@ to the intended receiver before an end-to-end bench test.
 
 The application files and target configurations were prepared and reviewed
 without compiling the vendor-dependent projects or testing hardware.
+
+## Recovered ESP32 Git history
+
+The source archive `slave-time-fixed.rar` contains an original Git checkout. The four reachable commits record `yashashemi81` as the Git author. Ali Saadatpour identifies these changes as his work. The original author field is retained for comparison with the archive.
+
+| Original commit | Author date | Subject |
+| --- | --- | --- |
+| `61426a57a74fbb7fa22562059c87c3ef30bda5bb` | 2024-10-06 | slave fixed |
+| `f1ce0a4ea95e5374eec856783635a89dfc6b81f0` | 2024-10-17 | battery_imu |
+| `b402447ecd30cb32bc8a4e4fea0a48ee4b041cec` | 2024-10-21 | 30mehr ok |
+| `f1d3c0e9ae54b61693265d35c43609dda6d22ce9` | 2024-10-22 | battery |
+
+The original Git objects remain in the source archive. The portfolio checkout contains the reviewed firmware snapshot and uses a local peer configuration.
