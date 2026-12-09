@@ -4,6 +4,12 @@ Two firmware experiments for an ICM-20948 inertial measurement sensor.
 The ESP32 streams time-stamped motion data wirelessly. The STM32G431
 variant streams raw motion samples for the CAN bench setup.
 
+## August 2024 CAN bring-up
+
+Ali Saadatpour authored the FUM CARE IMU CAN bring-up guide dated 10 August 2024 (1403/05/20). It covers ESP32 serial flashing, a two-node CAN test setup and a Raspberry Pi-to-ESP32 bench check with both endpoints configured for 1 Mbit/s.
+
+Pages 23–24 record a two-way test exchange. The Raspberry Pi sent a test message split across two Classical CAN frames. The ESP32 showed the received message in its serial monitor and returned a success message that the Pi received. This verifies communication for that setup. The recovered ESP-NOW and STM32 firmware variants below are separate source snapshots.
+
 ## ESP32 and ESP-NOW
 
 The PlatformIO project targets esp32dev using the Arduino framework. It
